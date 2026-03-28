@@ -1,0 +1,2 @@
+"id","entry_date","start_time","end_time","duration_minutes","notes","billable","client_name","project_name","task_name","hourly_rate"
+1,"2026-03-12T06:00:00.000Z","2026-03-12T15:00:00.000Z","2026-03-12T17:00:00.000Z",120,"Built homepage sections and pricing blocks","Yes","Acme Client","Website Redesign","Build Landing Page","85.00"

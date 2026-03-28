@@ -1,0 +1,2 @@
+"id","entry_date","start_time","end_time","duration_minutes","notes","billable","client_name","project_name","task_name","hourly_rate"
+2,"2026-03-15T06:00:00.000Z","2026-03-15T16:00:00.000Z","2026-03-15T18:30:00.000Z",150,"Built reporting widgets and task summary table","Yes","Northwind Client","Internal Dashboard","Build Reports Page","95.00"
