@@ -1,0 +1,7 @@
+server/node_modules/
+server/.env
+server/uploads/
+dist/
+coverage/
+npm-debug.log*
+*.csv
